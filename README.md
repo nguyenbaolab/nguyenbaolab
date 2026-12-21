@@ -4,6 +4,11 @@ I'm a developer based in Finland who builds applications and AI agent systems. I
 
 Self-taught developer, graduated in Business Information Technology from LAB University of Applied Sciences.
 
+## Achievements
+
+- **3rd place, Fortum challenge**, [Junction 2025](https://www.hackjunction.com) hackathon (Helsinki, November 2025)
+- **Finalist**, [Huawei 2026 Finland Tech Arena](https://huawei.agorize.com/en/challenges/2026-finland-tech-arena): Activity Detection From Physiology-Only Data (AI in Health)
+
 ## Featured projects
 
 | Project | What it is | Main tech |
