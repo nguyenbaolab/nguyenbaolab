@@ -14,7 +14,7 @@ Self-taught developer, graduated in Business Information Technology from LAB Uni
 | Project | What it is | Main tech |
 |---|---|---|
 | [jarvis-compass](https://github.com/nguyenbaolab/jarvis-compass) | A personal planning assistant that lives in Telegram. It turns a goal into dated tasks, warns when a day holds more than 8 hours of work, and sends a morning digest. | Python on Cloudflare Workers, FastAPI, Supabase Postgres, Claude |
-| [chino-warehouse](https://github.com/nguyenbaolab/chino-warehouse) | A warehouse/inventory app built for a small restaurant: zone map, products, batches, expiry dates and barcode scanning. | React Native (Expo), TypeScript, Zustand, Supabase |
+| [varasto](https://github.com/nguyenbaolab/varasto) | An inventory app for a small retail warehouse and shop floor: zone map, products, batches, expiry dates and barcode scanning. | React Native (Expo), TypeScript, Zustand, Supabase |
 | [muisti](https://github.com/nguyenbaolab/muisti) | A web app for learning Finnish vocabulary from user-uploaded decks, with spaced-repetition review and per-user progress. | React, TypeScript, Vite, Tailwind CSS, Supabase, Cloudflare |
 | [jobwatch_intake](https://github.com/nguyenbaolab/jobwatch_intake) | The intake step of a job-posting tracker: reads a posting draft, validates it, stores it as JSON, and defines a gold-label format for scoring extractors later. | Python, pytest, Clean Architecture |
 | [discord-study-coach](https://github.com/nguyenbaolab/discord-study-coach) | A gentle Discord bot that supports studying and working: task board, daily check-ins, deadline reminders and a weekly summary, with AI only where conversation is needed. | TypeScript, Cloudflare Workers, Durable Objects, D1, Claude API |
